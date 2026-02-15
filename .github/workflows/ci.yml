@@ -2,7 +2,7 @@ name: CI - Build, Test & Push
 
 on:
   push:
-    branches: [main, master]
+    branches: [main, master, fix_branch]
   pull_request:
     branches: [main, master]
 
